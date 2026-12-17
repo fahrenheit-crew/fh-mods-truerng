@@ -4,7 +4,7 @@ using System.IO;
 
 namespace Fahrenheit.Mods.TrueRNG;
 
-[FhLoad(FhGameId.FFX)]
+[FhLoad(FhGameId.FFX | FhGameId.FFX2 | FhGameId.FFX2LM)]
 public class TrueRNGModule : FhModule {
     public override bool init(FhModContext mod_context, FileStream global_state_file) {
         // Hook the target function through FhCall:
