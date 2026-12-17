@@ -1,5 +1,7 @@
 ﻿// SPDX-License-Identifier: MIT
 
+using System.IO;
+
 namespace Fahrenheit.Mods.TrueRNG;
 
 [FhLoad(FhGameId.FFX)]
